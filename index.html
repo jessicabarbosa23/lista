@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6ª Avaliação da Disciplina PFEI - Trabalho de JavaScript</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <h1>6ª Avaliação da Disciplina
+        <br>
+         PFEI - Trabalho de JavaScript</h1>
+    
+    <div class="objetivo">
+        <strong>Objetivo:</strong> Implemente Tarefas do dia a dia para fazer!!
+    </div>
+    
+    <div class="area-entrada">
+        <input type="text" id="inputTarefa" placeholder="Digite uma nova tarefa...">
+        <button class="btnListaTarefas" cid="botaoAdicionar" onclick="adicionarLista()">Adicionar</button>
+    </div>
+    
+    <div class="divTarefas">
+        <strong>Lista de Tarefas:</strong>
+        <ul id="listaTarefas">
+        <!-- As tarefas aparecerão aqui -->
+        </ul> 
+        <div class="divBtn">
+                <button onclick="limparLista ()" id="btnlimparLista()"  class="btnListaTarefas">Limpar Lista</button>
+                <button onclick="ordenarLista()" id="btnordenarLista()" class="btnListaTarefas">Ordenar Lista</button>
+        </div>
+    </div>
+        
+    
+
+</body>
+</html>
